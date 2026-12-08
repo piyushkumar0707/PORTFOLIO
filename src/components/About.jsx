@@ -1,6 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { PROFILE, SKILL_GROUPS } from '../data/portfolioData';
 import SectionHead from './SectionHead';
+import NowCard from './NowCard';
 
 const PROFILES = [
   { label: 'LeetCode', href: PROFILE.links.leetcode },
@@ -61,18 +62,21 @@ export default function About() {
             </div>
           </div>
 
-          <div className="toolkit" data-reveal>
-            <p className="mono toolkit__k">Toolkit</p>
-            {SKILL_GROUPS.map(g => (
-              <div className="toolkit__group" key={g.title}>
-                <h4>{g.title}</h4>
-                <ul className="chips">
-                  {g.items.map(i => (
-                    <li key={i}>{i}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+          <div className="about__side">
+            <NowCard />
+            <div className="toolkit" data-reveal>
+              <p className="mono toolkit__k">Toolkit</p>
+              {SKILL_GROUPS.map(g => (
+                <div className="toolkit__group" key={g.title}>
+                  <h4>{g.title}</h4>
+                  <ul className="chips">
+                    {g.items.map(i => (
+                      <li key={i}>{i}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

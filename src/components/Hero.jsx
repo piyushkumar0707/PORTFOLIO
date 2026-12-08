@@ -1,14 +1,8 @@
-import { ArrowDown, ArrowUpRight, Github, Linkedin } from 'lucide-react';
+import { ArrowDown, Github, Linkedin } from 'lucide-react';
 import { HERO_METRICS, PROFILE } from '../data/portfolioData';
 import { useClock } from '../hooks';
 import ResumeMenu from './ResumeMenu';
-
-const NOW = [
-  { k: 'Role', v: 'AI Development Trainee', s: 'Kommonify Ventures' },
-  { k: 'Shipping', v: 'AI résumé builder', s: 'Live across partner colleges' },
-  { k: 'Exploring', v: 'Voice-first assessments', s: 'CEFR English lab · Versant-style tests' },
-  { k: 'Next', v: 'SDE & AI engineering roles', s: 'Graduating 2027' },
-];
+import LanyardBadge from './LanyardBadge';
 
 export default function Hero() {
   const time = useClock();
@@ -32,7 +26,9 @@ export default function Hero() {
         <div className="hero__grid">
           <div className="hero__copy">
             <h1 className="hero__title">
-              <span className="line" style={{ '--d': 0 }}>Backends that</span>
+              <span className="line" style={{ '--d': 0 }}>
+                Backends that
+              </span>
               <span className="line" style={{ '--d': 1 }}>
                 <em>hold up</em> under load,
               </span>
@@ -63,25 +59,8 @@ export default function Hero() {
             </div>
           </div>
 
-          <aside className="now spot fade-up" style={{ '--d': 3 }} aria-label="What I'm doing now">
-            <div className="now__head mono">
-              <span>/now</span>
-              <span>Updated Dec 2026</span>
-            </div>
-            <ul>
-              {NOW.map(item => (
-                <li key={item.k}>
-                  <span className="mono now__k">{item.k}</span>
-                  <span>
-                    <strong>{item.v}</strong>
-                    <small>{item.s}</small>
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <a className="now__foot mono" href="#experience">
-              Full timeline <ArrowUpRight size={14} />
-            </a>
+          <aside className="hero__badge fade-up" style={{ '--d': 2 }} aria-label="ID badge">
+            <LanyardBadge />
           </aside>
         </div>
 
