@@ -15,6 +15,9 @@ export default function Hero() {
 
   return (
     <section className="hero" id="top">
+      <span className="hero__glow hero__glow--a" aria-hidden="true" />
+      <span className="hero__glow hero__glow--b" aria-hidden="true" />
+      <span className="hero__glow hero__glow--c" aria-hidden="true" />
       <div className="wrap">
         <div className="hero__meta mono">
           <span>Portfolio — 2026 edition</span>
@@ -60,7 +63,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <aside className="now fade-up" style={{ '--d': 3 }} aria-label="What I'm doing now">
+          <aside className="now spot fade-up" style={{ '--d': 3 }} aria-label="What I'm doing now">
             <div className="now__head mono">
               <span>/now</span>
               <span>Updated Dec 2026</span>

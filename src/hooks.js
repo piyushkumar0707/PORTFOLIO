@@ -1,18 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 
-export function useTheme() {
-  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light');
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    try {
-      localStorage.setItem('theme', theme);
-    } catch {
-      /* ignore */
-    }
-  }, [theme]);
-  return [theme, () => setTheme(t => (t === 'dark' ? 'light' : 'dark'))];
-}
-
 /** Adds `is-in` to the element once it scrolls into view. */
 export function useInView(options = { threshold: 0.25 }) {
   const ref = useRef(null);

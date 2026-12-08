@@ -6,7 +6,7 @@ export default function Experience() {
     <section className="section section--alt" id="experience">
       <div className="wrap">
         <SectionHead
-          n="02"
+          n="03"
           kicker="Experience"
           title={
             <>

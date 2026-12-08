@@ -18,7 +18,7 @@ export default function Contact() {
     <section className="contact" id="contact">
       <div className="wrap">
         <p className="mono contact__kicker" data-reveal>
-          <span>05</span> Contact
+          <span>06</span> Contact
         </p>
         <h2 className="contact__title" data-reveal>
           Have a hard problem? <br />

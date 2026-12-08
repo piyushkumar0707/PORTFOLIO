@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <!-- Source for public/og-preview.png (1200×630). Regenerate with the command in README.md. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Geist:wght@500;600&family=Geist+Mono:wght@500&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      html, body { width: 1200px; height: 630px; overflow: hidden; }
+      body {
+        position: relative;
+        background: #07070a;
+        color: #f6f6f8;
+        font-family: 'Geist', sans-serif;
+        padding: 64px 72px;
+        display: flex;
+        flex-direction: column;
+      }
+      .grid {
+        position: absolute; inset: 0;
+        background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+        background-size: 56px 56px;
+        mask-image: radial-gradient(ellipse 80% 80% at 30% 30%, #000 20%, transparent 75%);
+      }
+      .glow { position: absolute; border-radius: 50%; filter: blur(80px); }
+      .g1 { width: 560px; height: 560px; right: -140px; top: -160px; background: radial-gradient(circle, rgba(255,61,127,.6), transparent 65%); }
+      .g2 { width: 460px; height: 460px; left: -180px; bottom: -220px; background: radial-gradient(circle, rgba(255,122,24,.45), transparent 65%); }
+      .g3 { width: 420px; height: 420px; right: 220px; bottom: -260px; background: radial-gradient(circle, rgba(180,75,255,.45), transparent 65%); }
+      .top { position: relative; display: flex; justify-content: space-between; align-items: center; }
+      .brand { display: flex; align-items: center; gap: 16px; font-weight: 600; font-size: 26px; }
+      .mark {
+        width: 56px; height: 56px; border-radius: 15px; display: grid; place-items: center;
+        background: linear-gradient(100deg, #ff7a18, #ff3d7f 52%, #b44bff); color: #fff;
+        font: italic 400 40px/1 Georgia, serif; padding-bottom: 6px; position: relative;
+      }
+      .mark i { position: absolute; right: 9px; bottom: 10px; width: 9px; height: 9px; border-radius: 50%; background: #fff; }
+      .status {
+        font: 500 18px 'Geist Mono', monospace; text-transform: uppercase; letter-spacing: .02em;
+        padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(46,232,122,.4); background: rgba(46,232,122,.08);
+        display: flex; align-items: center; gap: 10px;
+      }
+      .status b { width: 11px; height: 11px; border-radius: 50%; background: #2ee87a; box-shadow: 0 0 12px #2ee87a; }
+      h1 {
+        position: relative; margin-top: auto;
+        font: 800 88px/1 'Bricolage Grotesque', sans-serif; letter-spacing: -0.03em;
+      }
+      h1 span {
+        background: linear-gradient(100deg, #ff7a18 0%, #ff3d7f 52%, #b44bff 100%);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      .foot {
+        position: relative; margin-top: 40px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.15);
+        display: flex; gap: 40px; font: 500 19px 'Geist Mono', monospace; text-transform: uppercase; color: #a3a3b0;
+      }
+      .foot strong { color: #f6f6f8; font-weight: 500; }
+    </style>
+  </head>
+  <body>
+    <div class="grid"></div>
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+
+    <div class="top">
+      <div class="brand"><span class="mark">p<i></i></span>Piyush Kumar Singh</div>
+      <div class="status"><b></b>Open to 2027 roles</div>
+    </div>
+
+    <h1>Backends that <span>hold up</span><br />under load, and AI<br />that <span>ships.</span></h1>
+
+    <div class="foot">
+      <span><strong>Backend · Full-stack · AI</strong></span>
+      <span>Kommonify Ventures</span>
+      <span>GSSoC Top 1%</span>
+      <span>piyush-singh.dev</span>
+    </div>
+  </body>
+</html>

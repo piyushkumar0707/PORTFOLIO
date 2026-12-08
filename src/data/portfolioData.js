@@ -55,7 +55,7 @@ export const HERO_METRICS = [
   { value: 'AIR 254', label: 'AINCAT 2026', detail: '98.55%ile Naukri Young Turks' },
   { value: 'Top 3,000', label: 'Amazon ML Summer School', detail: '2026 Pan-India Shortlist' },
   { value: '#32 / 3,414', label: 'GSSoC 2025 (Top 1%)', detail: '48+ Merged PRs · 10+ Repos' },
-  { value: '630+ DSA', label: 'Problem Solving', detail: '800+ GitHub Contributions' },
+  { value: '630+ DSA', label: 'Problem Solving', detail: '1,000+ GitHub contributions this year' },
 ];
 
 export const EXPERIENCES = [
@@ -357,7 +357,7 @@ export const ACHIEVEMENTS = [
   {
     title: 'Competitive Coding & DSA',
     badge: '630+ Problems',
-    detail: '280+ on LeetCode (100-Day Badge), 200+ on GeeksforGeeks (176th Inst. Rank), 150+ on Coding Ninjas, 800+ GitHub contributions.',
+    detail: '280+ on LeetCode (100-Day Badge), 200+ on GeeksforGeeks (176th Inst. Rank), 150+ on Coding Ninjas, 1,000+ GitHub contributions in the last year.',
   },
   {
     title: 'CodeClash — DSA MasterMind & CodeSprint',
@@ -403,4 +403,27 @@ export const CERTIFICATIONS = [
     date: 'May 2025',
     link: 'https://media.geeksforgeeks.org/courses/certificates/13ab697fc9d09addbe68a46d0177a6b8.pdf',
   },
+];
+
+/* Certificate gallery: images live in /public/certs (<id>.webp full size, <id>-thumb.webp preview). */
+const ORACLE_GENAI = 'https://catalog-education.oracle.com/ords/certview/sharebadge?id=89A6B4FFD84462B69642F0742A7C82A3EE953B34AAF1A909240F9483426A2AF3';
+const ORACLE_FOUNDATIONS = 'https://catalog-education.oracle.com/ords/certview/sharebadge?id=DDF1498F3C03E2F5E7390AC91CE0C39E26BA42BBC06B50A23C351B7DF88CACE1';
+
+export const CERT_CATEGORIES = ['All', 'Ranks & awards', 'Experience', 'AI & cloud', 'Engineering'];
+
+export const CERT_GALLERY = [
+  { id: 'amazon-ml', title: 'Amazon ML Summer School 2026', issuer: 'Amazon', date: 'Aug 2026', category: 'Ranks & awards', w: 720, h: 509 },
+  { id: 'gssoc-top50', title: 'GSSoC 2025 — Top 50 Contributor', issuer: 'GirlScript Foundation', date: '2025', category: 'Ranks & awards', w: 720, h: 509 },
+  { id: 'ethara-internship', title: 'LLM Post-Training Internship', issuer: 'Ethara AI', date: 'Feb 2026', category: 'Experience', w: 556, h: 720 },
+  { id: 'oracle-genai-pro', title: 'OCI 2025 Generative AI Professional', issuer: 'Oracle', date: 'Oct 2025', category: 'AI & cloud', link: ORACLE_GENAI, w: 720, h: 556 },
+  { id: 'naukri-young-turks', title: 'Young Turks 2025 — 98.55 percentile', issuer: 'Naukri Campus', date: 'Sep 2025', category: 'Ranks & awards', w: 720, h: 518 },
+  { id: 'aincat-254', title: 'All India NCAT 2026 — AIR 254', issuer: 'Naukri Campus', date: 'May 2026', category: 'Ranks & awards', w: 720, h: 215 },
+  { id: 'oracle-ai-foundations', title: 'OCI 2025 AI Foundations Associate', issuer: 'Oracle', date: 'Sep 2025', category: 'AI & cloud', link: ORACLE_FOUNDATIONS, w: 720, h: 556 },
+  { id: 'codeclash-81', title: 'CodeClash DSA MasterMind — Rank 81', issuer: 'Lets Code · Unstop', date: '', category: 'Ranks & awards', w: 720, h: 509 },
+  { id: 'oracle-fusion-agent', title: 'Fusion AI Agent Studio Foundations', issuer: 'Oracle', date: 'Dec 2025', category: 'AI & cloud', w: 720, h: 556 },
+  { id: 'codeclash-190', title: 'CodeClash CodeSprint Final — Rank 190', issuer: 'Lets Code · Unstop', date: '', category: 'Ranks & awards', w: 720, h: 509 },
+  { id: 'opencv', title: 'OpenCV Bootcamp — 100% grade', issuer: 'OpenCV University', date: 'Jan 2026', category: 'AI & cloud', w: 720, h: 504 },
+  { id: 'gssoc-badges', title: 'GSSoC 2025 badges', issuer: 'GirlScript Foundation', date: '2025', category: 'Ranks & awards', w: 720, h: 464 },
+  { id: 'postman', title: 'Postman API Fundamentals Student Expert', issuer: 'Postman', date: 'Sep 2025', category: 'Engineering', link: 'https://badgr.com/public/assertions/NW1Y1z-lSkqoaSV0CYAXYg', w: 720, h: 545 },
+  { id: 'gfg-160', title: 'GfG 160 Days of Problem Solving', issuer: 'GeeksforGeeks', date: 'May 2025', category: 'Engineering', link: 'https://media.geeksforgeeks.org/courses/certificates/13ab697fc9d09addbe68a46d0177a6b8.pdf', w: 720, h: 509 },
 ];

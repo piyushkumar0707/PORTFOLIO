@@ -14,7 +14,7 @@ export default function About() {
     <section className="section" id="about">
       <div className="wrap">
         <SectionHead
-          n="03"
+          n="04"
           kicker="About"
           title={
             <>

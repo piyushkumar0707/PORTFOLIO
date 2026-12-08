@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, Moon, Sun, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useActiveSection } from '../hooks';
 import ResumeMenu from './ResumeMenu';
 
@@ -10,11 +10,10 @@ const LINKS = [
   { id: 'contact', label: 'Contact' },
 ];
 
-export default function Nav({ theme, onToggleTheme, onOpenPalette }) {
+export default function Nav() {
   const active = useActiveSection(LINKS.map(l => l.id));
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -45,13 +44,6 @@ export default function Nav({ theme, onToggleTheme, onOpenPalette }) {
         </nav>
 
         <div className="nav__actions">
-          <button className="kbd-btn" onClick={onOpenPalette} aria-label="Open command menu">
-            <kbd>{isMac ? '⌘' : 'Ctrl'}</kbd>
-            <kbd>K</kbd>
-          </button>
-          <button className="icon-btn" onClick={onToggleTheme} aria-label="Toggle colour theme">
-            {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
-          </button>
           <ResumeMenu className="nav__resume" label="Résumé" />
           <button className="icon-btn nav__burger" onClick={() => setOpen(o => !o)} aria-label="Toggle menu">
             {open ? <X size={18} /> : <Menu size={18} />}

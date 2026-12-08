@@ -47,7 +47,7 @@ function Bench({ item }) {
 function CaseStudy({ project, index }) {
   const [open, setOpen] = useState(false);
   return (
-    <article className="case" data-reveal>
+    <article className="case spot" data-reveal>
       <header className="case__head">
         <span className="mono case__idx">{String(index + 1).padStart(2, '0')}</span>
         <div>
@@ -126,7 +126,7 @@ function CaseStudy({ project, index }) {
 
 function SmallProject({ project, index }) {
   return (
-    <article className="mini" data-reveal>
+    <article className="mini spot" data-reveal>
       <div className="mini__top">
         <span className="mono">{String(index + 1).padStart(2, '0')}</span>
         <div className="mini__links">
